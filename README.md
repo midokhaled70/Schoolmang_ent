@@ -1,57 +1,87 @@
+🎓 School Management System
 
-# School Management System
+This repository hosts a full-featured School Management System, built as a cross-platform application using modern Microsoft and web technologies such as .NET, C#, and Angular.
 
-This repository contains a comprehensive School Management System developed as a cross-platform application using a stack of technologies including .NET, C#, Angular, and more. The project serves as a practical application of skills acquired through a 1.2-year course on Building Cross-Platform Apps Using Microsoft .NET C#. The aim was to implement ERP-level functionality covering all aspects of school administration.
+The project was developed as part of a 1.2-year professional training program in Cross-Platform Application Development with Microsoft .NET C#, aiming to deliver an ERP-style solution that covers the core operational needs of educational institutions.
 
-## Technologies Used
+🚀 Technology Stack
+Backend
 
-- **Backend**
-  - .NET 8
-  - ASP.NET Core Web API
-  - Entity Framework Core
-  - JWT Token-based Authentication and Authorization
+.NET 8
 
-- **Frontend**
-  - Angular 17
-  - Syncfusion Angular for enhanced UI/UX
-  - FastReport for reporting
+ASP.NET Core Web API
 
-## Main Features
+Entity Framework Core
 
-- **Core Modules**
-  - Attendance Tracking
-  - Exam Schedule Management
-  - Marks Entry and Grading
-  - Staff and Student Management
-  - Subject Management
-  - Payment Handling
-  - Dashboard for comprehensive data visualization
+JWT-based Authentication & Authorization
 
-- **Security Implementation**
-  - Identity and Access Control
-  - Registration and Login functionalities secured with JWT tokens on both frontend (Angular) and backend (API).
+Frontend
 
-## Collaborators
+Angular 17
 
-This project was a collaborative effort involving:
-- [Mohammad Mazharul Islam](https://github.com/Mazharul-DotnetDev)
-- [Sayed Zahidul Hoque](https://github.com/ProgZahidul)
-- [Tamzid-Ahammad](https://github.com/Tamzid-Ahammad)
-- [Nayem Sharif](https://github.com/Coder-Nayem)
-- [S-M-LUTFAR-RAHMAN](https://github.com/S-M-LUTFAR-RAHMAN)
+Syncfusion Angular (advanced UI components)
 
-## Development Tools
+FastReport (report generation)
 
-- Visual Studio 2022
-- SQL Server Management Studio 2019
-- SQL Server 2022
-- Postman for API testing
-- Swagger for API documentation
-- FastReport for enhanced reporting capabilities
+✨ Key Features
+Core Modules
 
-## How to Run
+Student & Staff Management
 
-1. **Build Solution:** Open the project in Visual Studio 2022 and build the solution.
-2. **Database Setup:** Use SQL Server Management Studio 2019 to update the database by running necessary migrations (`Update-Database`).
-3. **Angular Setup:** Navigate to the Angular project directory, install node modules (`npm install`), and build the Angular application.
-4. **Run Projects:** Start both the API and Angular projects to launch the School Management System.
+Attendance Tracking
+
+Exam Scheduling
+
+Marks Entry & Grading System
+
+Subject Management
+
+Payment Processing
+
+Interactive Dashboard with data visualization
+
+Security
+
+User Registration & Login
+
+Role-based Identity Management
+
+Secure JWT authentication implemented on both frontend and backend
+
+🛠 Development Environment
+
+Visual Studio 2022
+
+SQL Server 2022
+
+SQL Server Management Studio 2019
+
+Postman (API testing)
+
+Swagger (API documentation)
+
+FastReport (professional reporting)
+
+▶ Getting Started
+
+Follow these steps to run the project locally:
+
+Build Backend
+Open the solution in Visual Studio 2022 and build the project.
+
+Configure Database
+Open SQL Server Management Studio and apply migrations:
+
+Update-Database
+
+
+Setup Frontend
+
+Navigate to the Angular folder and run:
+
+npm install
+
+
+Run Application
+
+Start both the ASP.NET API and Angular projects to launch the system.
